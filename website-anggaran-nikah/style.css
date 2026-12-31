@@ -1,0 +1,25 @@
+:root{--bg:#faf6f0;--card:#fffdf9;--ink:#3d342f;--mut:#75665d;--line:#e8dcd0;--rose:#8f4a55;--sage:#5f7360}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px 16px calc(90px + env(safe-area-inset-bottom))}
+h1,h2,.big{font-family:'Cormorant Garamond',Georgia,serif;color:var(--rose);margin:0}
+h1{text-align:center;font-size:2rem}h1+p{text-align:center;color:var(--mut);margin:0 0 12px}
+h2{font-size:1.4rem;margin-bottom:8px}.big{font-size:2rem}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;max-width:160px;min-width:0;padding:4px 2px;font-size:12px;background:none;color:var(--mut)}
+nav button span{display:block;font-size:20px;line-height:1.4;border-radius:20px;width:52px;margin:auto}
+nav button[aria-current=true]{color:var(--rose);font-weight:600}
+nav button[aria-current=true] span{background:var(--line)}
+section,.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+button{font:inherit;background:var(--rose);color:#fff;border:0;border-radius:10px;padding:9px 12px;cursor:pointer}
+button.ghost{background:none;color:var(--rose);border:1px solid var(--line);padding:4px 10px}
+label{display:block;font-size:13px;color:var(--mut);margin-top:8px}
+input,select{font:inherit;width:100%;padding:9px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input[type=checkbox]{width:auto}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;border-top:1px solid var(--line);padding:9px 0}
+.row small{display:block;color:var(--mut)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:var(--sage)}
+.late{color:#b3261e;font-weight:600}
+[hidden]{display:none!important}
+@media (min-width:800px){main{max-width:960px}#view{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}#view section{margin:0}}
