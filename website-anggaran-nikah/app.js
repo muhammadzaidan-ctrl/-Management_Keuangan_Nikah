@@ -1,5 +1,5 @@
 // ===== ISI BAGIAN INI (lihat PANDUAN.md). Kosong = mode lokal, data hanya di perangkat ini. =====
-const FIREBASE_CONFIG = null; // { apiKey:"…", authDomain:"…", projectId:"…", appId:"…" }
+const FIREBASE_CONFIG = { apiKey: "AIzaSyARvlC9H9HnlsC2PxBn1REzN0aq1AVM_Sk", authDomain: "management-b300a.firebaseapp.com", projectId: "management-b300a", storageBucket: "management-b300a.firebasestorage.app", messagingSenderId: "645097772843", appId: "1:645097772843:web:82cdac2d6a5666c631176e" };
 
 /*calc*/
 const SOURCES = ['Saya','Pasangan','Ortu saya','Ortu pasangan','Lainnya'];
