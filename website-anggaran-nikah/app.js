@@ -2,7 +2,7 @@
 const FIREBASE_CONFIG = { apiKey: "AIzaSyARvlC9H9HnlsC2PxBn1REzN0aq1AVM_Sk", authDomain: "management-b300a.firebaseapp.com", projectId: "management-b300a", storageBucket: "management-b300a.firebasestorage.app", messagingSenderId: "645097772843", appId: "1:645097772843:web:82cdac2d6a5666c631176e" };
 
 /*calc*/
-const SOURCES = ['Saya','Pasangan','Ortu saya','Ortu pasangan','Lainnya'];
+const SOURCES = ['Zaidan','Nadzifah','Ortu Zaidan','Ortu Nadzifah','Lainnya'];
 function calc(items, today) {
   const set = items.find(x => x.id === 'settings') || {};
   const date = set.date || '2032-12', rate = Number(set.rate ?? 5);
